@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - My Website</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>Community Member Registration Portal</h1>
+    <nav>
+      <ul>
+        <li><a href="page1.html">Home (Page 1)</a></li>
+        <li><a href="page2.html">About Me (Page 2)</a></li>
+        <li><a href="page3.html">Markup Guide (Page 3)</a></li>
+        <li><a href="page4.html">Register (Page 4)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+    <h2>Create Your Account</h2>
+
+    <form action="#" method="post">
+
+      <!-- Fieldset 1: Personal Details -->
+      <fieldset>
+        <legend>Section 1: Personal Profile Information</legend>
+
+        <div>
+          <label for="fullname">Full Legal Name *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g., Jane Smith" required>
+          <small>Enter your first and last name as you would like them to appear on certificates.</small>
+        </div>
+
+        <div>
+          <label for="email">Primary Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="jane.smith@example.com" required>
+          <small>Your verification link and security alerts will be sent here.</small>
+        </div>
+
+        <div>
+          <label for="phone">Phone Number (Format: 0412-345-678)</label>
+          <input type="tel" id="phone" name="phone" placeholder="0412-345-678" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}"
+            title="Use the format 0412-345-678">
+          <small>Optional. Used solely for two-factor authentication (2FA).</small>
+        </div>
+
+        <div>
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob">
+        </div>
+
+        <div>
+          <label for="gender">Gender Identity</label>
+          <select id="gender" name="gender">
+            <option value="prefer-not">Prefer not to say</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="non-binary">Non-binary</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- Fieldset 2: Account & Plan -->
+      <fieldset>
+        <legend>Section 2: Account Security &amp; Plan Selection</legend>
+
+        <div>
+          <label for="username">Preferred Username *</label>
+          <input type="text" id="username" name="username" placeholder="janesmith_dev" required>
+        </div>
+
+        <div>
+          <label for="password">Account Password (Min 8 chars) *</label>
+          <input type="password" id="password" name="password" minlength="8" required>
+        </div>
+
+        <div>Select Membership Tier *</div>
+        <div>
+          <input type="radio" id="tier-free" name="tier" value="free" checked required>
+          <label for="tier-free">Community Tier Free forever. Public forums &amp; guides.</label>
+        </div>
+        <div>
+          <input type="radio" id="tier-pro" name="tier" value="pro">
+          <label for="tier-pro">Pro Tier ($12/mo) Workshop recordings &amp; code reviews.</label>
+        </div>
+        <div>
+          <input type="radio" id="tier-enterprise" name="tier" value="enterprise">
+          <label for="tier-enterprise">Enterprise ($49/mo) 1-on-1 mentorship &amp; team support.</label>
+        </div>
+
+        <div>
+          <label for="experience">Coding Experience (0&ndash;10 years)</label>
+          <input type="range" id="experience" name="experience" min="0" max="10" value="2">
+        </div>
+      </fieldset>
+
+      <!-- Fieldset 3: Preferences & Terms -->
+      <fieldset>
+        <legend>Section 3: Communication Preferences &amp; Legal Terms</legend>
+
+        <div>
+          <label for="role">Primary Occupation / Professional Role</label>
+          <select id="role" name="role">
+            <option value="student">Full-Time Student</option>
+            <option value="frontend">Frontend Developer</option>
+            <option value="fullstack">Full-stack Engineer</option>
+            <option value="designer">UI/UX Designer</option>
+            <option value="other">Other Professional</option>
+          </select>
+        </div>
+
+        <div>Subscriptions &amp; Email Updates</div>
+        <div>
+          <input type="checkbox" id="newsletter" name="updates" value="newsletter" checked>
+          <label for="newsletter">Weekly Technical Newsletter (Curated HTML/CSS articles)</label>
+          <input type="checkbox" id="webinars" name="updates" value="webinars">
+          <label for="webinars">Upcoming Live Webinar Announcements &amp; Invites</label>
+          <input type="checkbox" id="releases" name="updates" value="releases">
+          <label for="releases">Product Release Notes &amp; Platform Security Updates</label>
+        </div>
+
+        <div>
+          <label for="bio">Short Bio / Learning Goals</label>
+          <textarea id="bio" name="bio" rows="3" cols="20"
+            placeholder="Tell us briefly about your web development goals or interests."></textarea>
+        </div>
+
+        <div>
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I have read and agree to the <a href="#">Terms of Service</a> and Privacy Policy *</label>
+        </div>
+      </fieldset>
+
+      <!-- Data Protection Notice -->
+      <p><small><strong>Data Protection Notice:</strong> Your personal information is collected only to create and
+          manage your account. It is stored securely, never sold or shared with third parties, and you can ask for it to
+          be updated or deleted at any time.</small></p>
+
+      <button type="submit">Submit Account Application</button>
+      <button type="reset">Clear Form Entries</button>
+    </form>
+
+    <p><a href="page1.html">Return to Home Landing Page (Page 1)</a> Step 4 of 4</p>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 My Web Project. Page 4 of 4.</p>
+  </footer>
+
+</body>
+
+</html>
