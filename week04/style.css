@@ -46,35 +46,34 @@ footer {
 /* =========================================
    Task 2 - Page Structure
    ========================================= */
-   header {
-    background-color: #990033;
-    color: #ffffff;
-    padding: 1rem 2rem;
-    display: flex;
-    align-items: center;
-    gap: 2rem;
-  }
-  
-  header img {
-    height: 48px;
-  }
-  
-  main {
-    max-width: 860px;
-    margin: 2rem auto 0;
-    padding: 0 1.5rem;
-  }
-  
-  aside {
-    background-color: #fce8ee;
-    padding: 1.5rem;
-    border-radius: 6px;
-    margin-top: 2rem;
-  }
+header {
+  background-color: #990033;
+  color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
 
-  /* =========================================
-   Task 3 - Flexbox Nav & Interactive States
-   ========================================= */
+header img {
+  height: 48px;
+}
+
+main {
+  max-width: 860px;
+  margin: 2rem auto 0;
+  padding: 0 1.5rem;
+}
+
+aside {
+  background-color: #fce8ee;
+  padding: 1.5rem;
+  border-radius: 6px;
+  margin-top: 2rem;
+}
+
+/* Task 3 - Flexbox Nav & Interactive States */
+
 nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -108,117 +107,117 @@ nav a:focus-visible {
 /* =========================================
    Task 4 - Form Styling
    ========================================= */
-   form {
-    background-color: #ffffff;
-    padding: 2rem;
-    border-radius: 8px;
-    border: 1px solid #cccccc;
-    max-width: 540px;
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-  
-  /* Each label/input group stacks: label on top, input underneath */
-  form div {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 0.25rem;
-  }
-  
-  /* The two buttons sit side by side */
-  form .form-actions {
-    display: flex;
-    gap: 0.5rem;
-  }
-  
-  .hint {
-    grid-column: 1 / -1;
-    font-size: 0.85rem;
-    color: #666666;
-  }
-  
-  fieldset {
-    padding: 1rem 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-  
-  label {
-    font-weight: 600;
-    color: #333333;
-  }
-  
-  input,
-  select,
-  textarea {
-    padding: 0.5rem 0.75rem;
-    border: 1px solid #cccccc;
-    border-radius: 4px;
-    font-family: inherit;
-    font-size: inherit;
-    width: 100%;
-  }
-  
-  /* Radio buttons, checkboxes and the slider keep their normal size */
-  input[type="radio"],
-  input[type="checkbox"],
-  input[type="range"] {
-    padding: 0;
-    border: none;
-  }
-  
-  button {
-    background-color: #990033;
-    color: #ffffff;
-    border: none;
-    border-radius: 4px;
-    padding: 0.5rem 1.5rem;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  
-  button:hover {
-    background-color: #770022;
-  }
-  
-  /* Valid / invalid feedback once the user has started typing */
-  input:not(:placeholder-shown):valid {
-    border-color: #28a745;
-  }
-  
-  input:not(:placeholder-shown):invalid {
-    border-color: #dc3545;
-  }
-  
-  /* =========================================
+form {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Each label/input group stacks: label on top, input underneath */
+form div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+}
+
+/* The two buttons sit side by side */
+form .form-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.hint {
+  grid-column: 1 / -1;
+  font-size: 0.85rem;
+  color: #666666;
+}
+
+fieldset {
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+label {
+  font-weight: 600;
+  color: #333333;
+}
+
+input,
+select,
+textarea {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: inherit;
+  width: 100%;
+}
+
+/* Radio buttons, checkboxes and the slider keep their normal size */
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"] {
+  padding: 0;
+  border: none;
+}
+
+button {
+  background-color: #990033;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:hover {
+  background-color: #770022;
+}
+
+/* Valid / invalid feedback once the user has started typing */
+input:not(:placeholder-shown):valid {
+  border-color: #28a745;
+}
+
+input:not(:placeholder-shown):invalid {
+  border-color: #dc3545;
+}
+
+/* =========================================
      Task 5 - Responsive Layout
      ========================================= */
-  @media (max-width: 600px) {
-    header {
-      flex-direction: column;
-      align-items: flex-start;
-    }
-  
-    nav ul {
-      flex-direction: column;
-    }
-  
-    main {
-      padding: 0 1rem;
-    }
-  
-    form .form-actions {
-      flex-direction: column;
-    }
-  
-    button {
-      width: 100%;
-    }
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
-  /* =========================================
+  nav ul {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 0 1rem;
+  }
+
+  form .form-actions {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* =========================================
    Week 4 - Form messages (used by js/form.js)
    ========================================= */
 #error-container {
