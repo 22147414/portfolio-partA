@@ -1,7 +1,7 @@
-// =========================================
+
 // Week 4 - JavaScript & DOM (page4.html)
 // All JavaScript for the registration form lives in this file.
-// =========================================
+
 
 // ---------- Task 1: Annual Membership Cost Display ----------
 const tierRadios = document.querySelectorAll('input[name="tier"]');
